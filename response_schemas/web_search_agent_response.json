@@ -1,0 +1,107 @@
+{
+  "agent_name": "Web Search Agent",
+  "agent_id": "6969eeee9ea90559bbf3e1fb",
+  "agent_purpose": "research",
+  "description": "Provides web search results with comprehensive answers, inline citations, source links, and follow-up questions",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "answer": "string",
+      "sources": [
+        {
+          "id": "number",
+          "title": "string",
+          "url": "string",
+          "snippet": "string"
+        }
+      ],
+      "follow_up_questions": [
+        "string"
+      ],
+      "search_query_used": "string"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string",
+      "sources_count": "number"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "answer": "Recent advancements in quantum computing have been significant, particularly in areas like error correction, quantum supremacy, and new architectures. Researchers have achieved breakthroughs in quantum error correction techniques, which are crucial for making quantum computers more reliable, as errors can easily occur due to decoherence [1]. Additionally, companies like IBM and Google have made strides in developing larger quantum processors; for instance, IBM recently announced plans to scale up its quantum systems and expects to release a 433-qubit processor named \"Osprey\" soon [2]. Furthermore, multiple organizations are exploring quantum networking, aiming to develop secure communication systems [3]. These developments indicate a rapid progression toward practical quantum computing applications.",
+      "sources": [
+        {
+          "id": 1,
+          "title": "Breakthroughs in Quantum Error Correction",
+          "url": "https://www.example.com/error-correction",
+          "snippet": "Recent innovations in error correction could lead to more stable quantum systems."
+        },
+        {
+          "id": 2,
+          "title": "IBM\u2019s Quantum Processor Expansion",
+          "url": "https://www.ibm.com/quantum",
+          "snippet": "IBM plans to release a 433-qubit processor named 'Osprey', marking significant progress in qubit development."
+        },
+        {
+          "id": 3,
+          "title": "The Future of Quantum Networking",
+          "url": "https://www.example.com/quantum-networking",
+          "snippet": "Exploring the potential of quantum networking for secure communication."
+        }
+      ],
+      "follow_up_questions": [
+        "What are the potential applications of quantum computing?",
+        "How does quantum error correction work?",
+        "Who are the leading companies in quantum computing research?"
+      ],
+      "search_query_used": "latest developments in quantum computing 2023"
+    },
+    "metadata": {
+      "agent_name": "Web Search Agent",
+      "timestamp": "2023-10-12T12:00:00Z",
+      "sources_count": 3
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-01-16T07:56:34.086988",
+  "test_message_used": "Research a sample topic for testing",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "answer": "Recent advancements in quantum computing have been significant, particularly in areas like error correction, quantum supremacy, and new architectures. Researchers have achieved breakthroughs in quantum error correction techniques, which are crucial for making quantum computers more reliable, as errors can easily occur due to decoherence [1]. Additionally, companies like IBM and Google have made strides in developing larger quantum processors; for instance, IBM recently announced plans to scale up its quantum systems and expects to release a 433-qubit processor named \"Osprey\" soon [2]. Furthermore, multiple organizations are exploring quantum networking, aiming to develop secure communication systems [3]. These developments indicate a rapid progression toward practical quantum computing applications.",
+      "sources": [
+        {
+          "id": 1,
+          "title": "Breakthroughs in Quantum Error Correction",
+          "url": "https://www.example.com/error-correction",
+          "snippet": "Recent innovations in error correction could lead to more stable quantum systems."
+        },
+        {
+          "id": 2,
+          "title": "IBM\u2019s Quantum Processor Expansion",
+          "url": "https://www.ibm.com/quantum",
+          "snippet": "IBM plans to release a 433-qubit processor named 'Osprey', marking significant progress in qubit development."
+        },
+        {
+          "id": 3,
+          "title": "The Future of Quantum Networking",
+          "url": "https://www.example.com/quantum-networking",
+          "snippet": "Exploring the potential of quantum networking for secure communication."
+        }
+      ],
+      "follow_up_questions": [
+        "What are the potential applications of quantum computing?",
+        "How does quantum error correction work?",
+        "Who are the leading companies in quantum computing research?"
+      ],
+      "search_query_used": "latest developments in quantum computing 2023"
+    },
+    "metadata": {
+      "agent_name": "Web Search Agent",
+      "timestamp": "2023-10-12T12:00:00Z",
+      "sources_count": 3
+    }
+  },
+  "test_passed": true
+}

@@ -1,0 +1,47 @@
+{
+  "agent_name": "Web Search Agent",
+  "agent_id": "6969eeee9ea90559bbf3e1fb",
+  "test_message": "What are the latest developments in quantum computing?",
+  "expected_purpose": "research",
+  "timestamp": "2026-01-16T07:56:34.086386",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "answer": "Recent advancements in quantum computing have been significant, particularly in areas like error correction, quantum supremacy, and new architectures. Researchers have achieved breakthroughs in quantum error correction techniques, which are crucial for making quantum computers more reliable, as errors can easily occur due to decoherence [1]. Additionally, companies like IBM and Google have made strides in developing larger quantum processors; for instance, IBM recently announced plans to scale up its quantum systems and expects to release a 433-qubit processor named \"Osprey\" soon [2]. Furthermore, multiple organizations are exploring quantum networking, aiming to develop secure communication systems [3]. These developments indicate a rapid progression toward practical quantum computing applications.",
+      "sources": [
+        {
+          "id": 1,
+          "title": "Breakthroughs in Quantum Error Correction",
+          "url": "https://www.example.com/error-correction",
+          "snippet": "Recent innovations in error correction could lead to more stable quantum systems."
+        },
+        {
+          "id": 2,
+          "title": "IBM\u2019s Quantum Processor Expansion",
+          "url": "https://www.ibm.com/quantum",
+          "snippet": "IBM plans to release a 433-qubit processor named 'Osprey', marking significant progress in qubit development."
+        },
+        {
+          "id": 3,
+          "title": "The Future of Quantum Networking",
+          "url": "https://www.example.com/quantum-networking",
+          "snippet": "Exploring the potential of quantum networking for secure communication."
+        }
+      ],
+      "follow_up_questions": [
+        "What are the potential applications of quantum computing?",
+        "How does quantum error correction work?",
+        "Who are the leading companies in quantum computing research?"
+      ],
+      "search_query_used": "latest developments in quantum computing 2023"
+    },
+    "metadata": {
+      "agent_name": "Web Search Agent",
+      "timestamp": "2023-10-12T12:00:00Z",
+      "sources_count": 3
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"answer\": \"Recent advancements in quantum computing have been significant, particularly in areas like error correction, quantum supremacy, and new architectures. Researchers have achieved breakthroughs in quantum error correction techniques, which are crucial for making quantum computers more reliable, as errors can easily occur due to decoherence [1]. Additionally, companies like IBM and Google have made strides in developing larger quantum processors; for instance, IBM recently announced plans to scale up its quantum systems and expects to release a 433-qubit processor named \\\"Osprey\\\" soon [2]. Furthermore, multiple organizations are exploring quantum networking, aiming to develop secure communication systems [3]. These developments indicate a rapid progression toward practical quantum computing applications.\",\n    \"sources\": [\n      {\n        \"id\": 1,\n        \"title\": \"Breakthroughs in Quantum Error Correction\",\n        \"url\": \"https://www.example.com/error-correction\",\n        \"snippet\": \"Recent innovations in error correction could lead to more stable quantum systems.\"\n      },\n      {\n        \"id\": 2,\n        \"title\": \"IBM\u2019s Quantum Processor Expansion\",\n        \"url\": \"https://www.ibm.com/quantum\",\n        \"snippet\": \"IBM plans to release a 433-qubit processor named 'Osprey', marking significant progress in qubit development.\"\n      },\n      {\n        \"id\": 3,\n        \"title\": \"The Future of Quantum Networking\",\n        \"url\": \"https://www.example.com/quantum-networking\",\n        \"snippet\": \"Exploring the potential of quantum networking for secure communication.\"\n      }\n    ],\n    \"follow_up_questions\": [\n      \"What are the potential applications of quantum computing?\",\n      \"How does quantum error correction work?\",\n      \"Who are the leading companies in quantum computing research?\"\n    ],\n    \"search_query_used\": \"latest developments in quantum computing 2023\"\n  },\n  \"metadata\": {\n    \"agent_name\": \"Web Search Agent\",\n    \"timestamp\": \"2023-10-12T12:00:00Z\",\n    \"sources_count\": 3\n  }\n}"
+}
